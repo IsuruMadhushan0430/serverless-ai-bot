@@ -1,0 +1,20 @@
+# Local Terraform state, plans, and sensitive variable values
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/*.tfplan
+terraform/tfplan
+terraform/terraform.tfvars
+
+# Generated Lambda build artifacts
+package/
+function.zip
+
+# Local virtual environments
+venv/
+
+# Python caches and local environment files
+__pycache__/
+*.py[cod]
+.env
+.env.*

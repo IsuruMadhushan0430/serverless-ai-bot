@@ -1,0 +1,5 @@
+aws_region          = "us-east-1"
+bot_name            = "my-telegram-ai-bot"
+telegram_bot_token  = "replace-with-your-telegram-bot-token"
+hf_api_key          = "replace-with-your-hugging-face-token"
+hf_model            = "replace-with-a-model-enabled-for-your-hf-providers"
